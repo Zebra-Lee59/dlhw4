@@ -1,0 +1,29 @@
+Using device: cuda:0
+Train: 100000, Dev: 400, Test: 1000
+Vocab zh=20000, en=20000
+/media/disk/02drive/11youli/miniconda3/envs/unsloth/lib/python3.10/site-packages/torch/nn/functional.py:5962: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  warnings.warn(
+/media/disk/02drive/11youli/miniconda3/envs/unsloth/lib/python3.10/site-packages/torch/nn/modules/transformer.py:508: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+Epoch 01/8 | loss 6.5237 | dev BLEU 3.53 | lr 3.86e-04 | 59.7s
+  sample: he said that the same time , it is not only a good job in the situation . ...
+  ref   : but he is a a tough fellow who displays not the slightest ambivalence in the fac...
+  -> saved best (dev BLEU=3.53)
+Epoch 02/8 | loss 4.7307 | dev BLEU 8.33 | lr 7.72e-04 | 57.3s
+  -> saved best (dev BLEU=8.33)
+Epoch 03/8 | loss 4.0959 | dev BLEU 11.73 | lr 9.13e-04 | 58.9s
+  -> saved best (dev BLEU=11.73)
+Epoch 04/8 | loss 3.7117 | dev BLEU 14.87 | lr 7.91e-04 | 59.6s
+  -> saved best (dev BLEU=14.87)
+Epoch 05/8 | loss 3.4789 | dev BLEU 16.13 | lr 7.07e-04 | 59.9s
+  sample: however , he was a tough <unk> of danger . in the face of risks , he never made correct ...
+  ref   : but he is a a tough fellow who displays not the slightest ambivalence in the fac...
+  -> saved best (dev BLEU=16.13)
+Epoch 06/8 | loss 3.3277 | dev BLEU 18.01 | lr 6.46e-04 | 58.3s
+  -> saved best (dev BLEU=18.01)
+Epoch 07/8 | loss 3.2191 | dev BLEU 18.87 | lr 5.98e-04 | 59.0s
+  -> saved best (dev BLEU=18.87)
+Epoch 08/8 | loss 3.1363 | dev BLEU 19.28 | lr 5.59e-04 | 58.3s
+  -> saved best (dev BLEU=19.28)
+
+Test BLEU-4: 19.90 (target > 14.0)
